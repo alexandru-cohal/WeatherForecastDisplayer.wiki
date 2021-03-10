@@ -43,3 +43,4 @@
 
 ### Future Improvements:
 * The _WiFi_ module is set to work in low power mode but for saving even more power, after a specific time (e.g. _10 minutes_) the display can be switched off and only when a touch button is pressed, it will be switched on again. I didn't implement this feature because I would like to see all the time the weather forecast for the current day, without needing to press any button.
+* Some other energy saving optimizations and settings could be found and implemented.
