@@ -6,6 +6,8 @@
 * Documentation (GitHub Wiki): https://github.com/alexandru-cohal/WeatherForecastDisplayer/wiki
 * Issues tracking (Trello): https://trello.com/b/C7TKDzqB/weather-forecast-displayer
 
+### This project was added to the _Arduino Project Hub_: [link](https://create.arduino.cc/projecthub/alexandrucohal/weather-forecast-displayer-1922e5)
+
 ### Detailed Description:
 * The _Opla_ unit running this project can run completely wireless, needing only a _WiFi_ connection and a battery as power source.
 * Weather forecast for 7 days (including the current day) is obtained from http://www.7timer.info (documentation available here: http://www.7timer.info/doc.php). By using _GET_ request and the provided _API_, the weather forecast data is obtained in _JSON_ format and then parsed.
